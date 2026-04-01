@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins', sans-serif;
+    box-sizing: border-box;
+ }
+ .header-text{
+    color: blue;
+    font-family: 'Segoe UI';
+    margin: 6%;
+ }
+ body{
+    background: antiquewhite;
+ }
+ .container{
+    flex-basis: 60%;
+    color: blue;
+margin-left: 60%;
+cursor: pointer;
+background-color: #fff;
+border-radius: 5%;
+padding-left: 10%;
+}
+.container2{
+   flex-basis: 60%;
+    color: blue;
+margin-left: 60%;
+cursor: pointer;
+background-color: #fff;
+border-radius: 5%;
+padding-left: 5%;
+margin-top: 1%;
+}    
+.container3{
+   flex-basis: 60%;
+    color: blue;
+margin-left: 60%;
+cursor: pointer;
+background-color: #fff;
+border-radius: 5%;
+padding-left: 5%;
+margin-top: 1%;
+}    
+.container4{
+   flex-basis: 60%;
+    color: blue;
+margin-left: 60%;
+cursor: pointer;
+background-color: #fff;
+border-radius: 5%;
+padding-left: 5%;
+margin-top: 1%;
+}    
+.container5{
+   flex-basis: 60%;
+    color:blue;
+margin-left: 60%;
+cursor: pointer;
+background-color: #fff;
+border-radius: 5%;
+padding-left: 5%;
+margin-top: 1%;
+}  
+.container6{
+   background-color: black;
+   color: yellowgreen;
+}
+.container7 h1 span{
+    color:gold ;
+}
+.container7{
+   flex-wrap: wrap;
+   justify-self: center;
+   margin-top: 5%;
+}
+
+
+input{
+   display: grid;
+   justify-self: center;
+   width: 15rem;
+   height: 2rem;
+   border-radius: 10px;
+   margin-bottom: 20px;
+   border: 1px solid#2600ff;
+   font-size: 0.8rem;
+   text-align: center;
+}
+
+button{
+  justify-self: center;
+  display: grid;
+  padding: 0.55rem 6.3rem;
+  border-radius: 10px;
+  background-color: blue;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover{
+   background-color: rgb(104, 104, 181);
+}
